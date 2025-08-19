@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet", href="style.css"/>
+    <title>Hobby Tracker</title>
+  </head>
+  <body>
+    <header>
+      <h1>Hobby Tracker</h1>
+    
+    </header>
+    <main>
+      <div class="container">
+          <p>Welcone to your hobby tracker! Please input a hobby</p>
+    <section class="hobbyField"" id="hobbyField">
+    <label for="existing-hobbies">Choose one of your hobbies</label>
+    <select id="existing-hobbies" name="existing-hobbies">
+      <option value='' selected>View Hobbies</option>
+    </select>
+    <br>
+ <br>
+        <label for="new-hobby">Add a new hobby</label> 
+    <input type="text" class="new-hobby" id="new-hobby" placeholder="Enter a new hobby..."/>
+    
+     </section >
+     <br>
+       
+     <section class="dayField" id="dayField">
+  <label for="days">Day</label>
+  <select id="days" name="days">
+    <option value="Monday" selected>Monday</option>
+    <option value="Tuesday">Tuesday</option>
+    <option value="Wednesday">Wednesday</option>
+    <option value="Thursday">Thursday</option>
+    <option value="Friday">Friday</option>
+    <option value="Saturday">Saturday</option>
+    <option value="Sunday">Sunday</option>
+  </select>
+  </section>
+  <br>    
+    <section class="ratingField" id="ratingField" >
+    
+    
+          <label for="rating-slider">Choose a rating</label>
+  <input type="range" id="rating" min="1" max="5" step="1" value="5" style="display:none"/>
+  <span id="star-display"></span>
+  <button type="submit" class="hobbyButton">Add</button>
+      <p class="output"></p>
+    </section>
+<br>
+  <section id="tableField">
+    <table>
+      <tr id="day-row">
+        <th>Day</th>
+        <td>Monday</td>
+        <td>Tuesday</td>
+        <td>Wednesday</td>
+        <td>Thursday</td>
+        <td>Friday</td>
+        <td>Saturday</td>
+        <td>Sunday</td>
+      </tr>
+      <tr id="hobby-row">
+        <th>Hobby</th>
+      </tr>
+    </table>
+
+  </section>
+     
+    </div>
+   
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
